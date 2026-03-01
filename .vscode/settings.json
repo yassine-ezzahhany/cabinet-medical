@@ -1,0 +1,9 @@
+{
+    "files.associations": {
+        "*.embeddedhtml": "html",
+        "stdlib.h": "c",
+        "medecin.h": "c",
+        "malloc.h": "c",
+        "prescriptionmedicament.h": "c"
+    }
+}
